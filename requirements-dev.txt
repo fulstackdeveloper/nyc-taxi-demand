@@ -1,0 +1,6 @@
+-r requirements.txt
+pyarrow>=17,<27
+scikit-learn==1.6.1
+pytest==8.3.5
+threadpoolctl>=3.1
+
